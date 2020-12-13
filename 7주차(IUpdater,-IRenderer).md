@@ -1,3 +1,4 @@
+# 7주차(IUpdater, IRenderer)
 IUpdater 인터페이스를 이용해서 NonRenderableObject도 계속해서 update될수 있게 함.
 
 IRenderer 인터페이스를 이용해서 눈에 보이는 오브젝트 render해주는 변수들을 관리해주고,
